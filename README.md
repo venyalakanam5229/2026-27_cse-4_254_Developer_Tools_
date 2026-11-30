@@ -1,2 +1,16 @@
-# 2026-27_cse-4_254_Developer_Tools_
-Developer Tools github commands
+# Student Portfolio
+
+## About
+I am learning Python, web development, Git, and technical documentation.
+
+## Projects
+- **Python Calculator:** A command-line calculator.
+- **Responsive Web Page:** An HTML and CSS practice project.
+
+## How to Run
+```bash
+python calculator.py
+```
+
+## Contact
+Add only the contact details you are comfortable sharing publicly.
